@@ -1,6 +1,7 @@
 ### Travelling Salesman Problem
 - http://www.randalolson.com/2018/04/11/traveling-salesman-portrait-in-python/
 - https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/optimal-road-trip/Computing%20the%20optimal%20road%20trip%20across%20the%20U.S..ipynb
+- https://www.roadandtrack.com/news/a37010690/48-state-driving-record-broken-86-hours-19-minutes/
 
 ### Python Modules
 #### gmplot
